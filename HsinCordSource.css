@@ -294,11 +294,7 @@
   order: 3;
 }
 
-.title_edbb22 > div {
-  font-size: 0;
-}
-
-.title_LnjVAX > div {
+:is(.defaultColor_MMUIw6, .lineClamp1_MMUIw6, .body-sm/medium_RAOoio) {
   content: var(--direct-message-text);
   font-size: 14px;
 }
@@ -307,6 +303,6 @@
   background: var(--direct-message-icon) center / contain no-repeat;
 }
 
-.title_edbb22 > svg > path {
+.title_LnjVAX > svg > path {
   display: none;
 }
