@@ -298,12 +298,12 @@
   font-size: 0;
 }
 
-.title_edbb22 > div::after {
+.title_LnjVAX > div {
   content: var(--direct-message-text);
   font-size: 14px;
 }
 
-.title_edbb22 > svg {
+.title_LnjVAX > svg {
   background: var(--direct-message-icon) center / contain no-repeat;
 }
 
